@@ -1,0 +1,446 @@
+[
+  {
+    "name": "Mapusa",
+    "network": "IMD Goa",
+    "district": "North Goa",
+    "taluka": "Bardez",
+    "coords": [
+      15.5833,
+      73.8167
+    ],
+    "status": "Historical approximate",
+    "kind": "Daily bulletin",
+    "source": "https://mausam.imd.gov.in/goa/mcdata/rainfall.pdf",
+    "coordinateSource": "https://prod-qt-images.s3.amazonaws.com/indiawaterportal/import/sites/default/files/iwp2/Watch_Keeping_Mechanism_NIO_2010.pdf#page=22",
+    "note": "Rounded coordinates from a historical NIO inventory. The current instrument location remains to be confirmed.",
+    "seasonal": 27.9,
+    "daily": 0,
+    "id": "RG-01"
+  },
+  {
+    "name": "Pernem",
+    "network": "IMD Goa",
+    "district": "North Goa",
+    "taluka": "Pernem",
+    "coords": [
+      15.7167,
+      73.7833
+    ],
+    "status": "Historical approximate",
+    "kind": "Daily bulletin",
+    "source": "https://mausam.imd.gov.in/goa/mcdata/rainfall.pdf",
+    "coordinateSource": "https://prod-qt-images.s3.amazonaws.com/indiawaterportal/import/sites/default/files/iwp2/Watch_Keeping_Mechanism_NIO_2010.pdf#page=22",
+    "note": "Rounded coordinates from a historical NIO inventory. The current instrument location remains to be confirmed.",
+    "seasonal": 37.4,
+    "daily": 0,
+    "id": "RG-02"
+  },
+  {
+    "name": "Panaji",
+    "network": "IMD Goa",
+    "district": "North Goa",
+    "taluka": "Tiswadi",
+    "coords": [
+      15.4833,
+      73.8167
+    ],
+    "status": "Historical approximate",
+    "kind": "Daily bulletin",
+    "source": "https://mausam.imd.gov.in/goa/mcdata/rainfall.pdf",
+    "coordinateSource": "https://prod-qt-images.s3.amazonaws.com/indiawaterportal/import/sites/default/files/iwp2/Watch_Keeping_Mechanism_NIO_2010.pdf#page=22",
+    "note": "Rounded coordinates from a historical NIO inventory. The current instrument location remains to be confirmed.",
+    "seasonal": 44.6,
+    "daily": 0,
+    "id": "RG-03"
+  },
+  {
+    "name": "Ela (Old Goa)",
+    "network": "IMD Goa",
+    "district": "North Goa",
+    "taluka": "Tiswadi",
+    "coords": [
+      15.4833,
+      73.9
+    ],
+    "status": "Historical approximate",
+    "kind": "Daily bulletin",
+    "source": "https://mausam.imd.gov.in/goa/mcdata/rainfall.pdf",
+    "coordinateSource": "https://prod-qt-images.s3.amazonaws.com/indiawaterportal/import/sites/default/files/iwp2/Watch_Keeping_Mechanism_NIO_2010.pdf#page=26",
+    "note": "Approximate location of the Old Goa AWS shown in the historical NIO map. The instrument used for current reporting may be at a different site.",
+    "seasonal": 58,
+    "daily": 0,
+    "id": "RG-04"
+  },
+  {
+    "name": "Sankhali",
+    "network": "IMD Goa",
+    "district": "North Goa",
+    "taluka": "Bicholim",
+    "coords": null,
+    "status": "Coordinates pending",
+    "kind": "Daily bulletin",
+    "source": "https://mausam.imd.gov.in/goa/mcdata/rainfall.pdf",
+    "coordinateSource": null,
+    "note": "The IMD bulletin identifies the reporting locality. Gauge coordinates remain to be confirmed.",
+    "seasonal": 59.4,
+    "daily": 0,
+    "id": "RG-05"
+  },
+  {
+    "name": "Valpoi",
+    "network": "IMD Goa",
+    "district": "North Goa",
+    "taluka": "Sattari",
+    "coords": [
+      15.5667,
+      74.1333
+    ],
+    "status": "Historical approximate",
+    "kind": "Daily bulletin",
+    "source": "https://mausam.imd.gov.in/goa/mcdata/rainfall.pdf",
+    "coordinateSource": "https://prod-qt-images.s3.amazonaws.com/indiawaterportal/import/sites/default/files/iwp2/Watch_Keeping_Mechanism_NIO_2010.pdf#page=22",
+    "note": "Rounded coordinates from a historical NIO inventory. The current instrument location remains to be confirmed.",
+    "seasonal": 75,
+    "daily": 0,
+    "id": "RG-06"
+  },
+  {
+    "name": "Ponda",
+    "network": "IMD Goa",
+    "district": "South Goa",
+    "taluka": "Ponda",
+    "coords": [
+      15.4,
+      74.0167
+    ],
+    "status": "Historical approximate",
+    "kind": "Daily bulletin",
+    "source": "https://mausam.imd.gov.in/goa/mcdata/rainfall.pdf",
+    "coordinateSource": "https://prod-qt-images.s3.amazonaws.com/indiawaterportal/import/sites/default/files/iwp2/Watch_Keeping_Mechanism_NIO_2010.pdf#page=22",
+    "note": "Rounded coordinates from a historical NIO inventory. The current instrument location remains to be confirmed.",
+    "seasonal": 63.2,
+    "daily": 0,
+    "id": "RG-07"
+  },
+  {
+    "name": "Dharbandora",
+    "network": "IMD Goa",
+    "district": "South Goa",
+    "taluka": "Dharbandora",
+    "coords": null,
+    "status": "Coordinates pending",
+    "kind": "Daily bulletin",
+    "source": "https://mausam.imd.gov.in/goa/mcdata/rainfall.pdf",
+    "coordinateSource": null,
+    "note": "The IMD bulletin identifies the reporting locality. Gauge coordinates remain to be confirmed.",
+    "seasonal": 105.3,
+    "daily": 0,
+    "id": "RG-08"
+  },
+  {
+    "name": "Canacona",
+    "network": "IMD Goa",
+    "district": "South Goa",
+    "taluka": "Canacona",
+    "coords": [
+      15.0167,
+      74.05
+    ],
+    "status": "Historical approximate",
+    "kind": "Daily bulletin",
+    "source": "https://mausam.imd.gov.in/goa/mcdata/rainfall.pdf",
+    "coordinateSource": "https://prod-qt-images.s3.amazonaws.com/indiawaterportal/import/sites/default/files/iwp2/Watch_Keeping_Mechanism_NIO_2010.pdf#page=22",
+    "note": "Rounded coordinates from a historical NIO inventory. The current instrument location remains to be confirmed.",
+    "seasonal": 106.2,
+    "daily": 0,
+    "id": "RG-09"
+  },
+  {
+    "name": "Dabolim",
+    "network": "IMD Goa",
+    "district": "South Goa",
+    "taluka": "Mormugao",
+    "coords": [
+      15.3667,
+      73.8333
+    ],
+    "status": "Historical approximate",
+    "kind": "Daily bulletin",
+    "source": "https://mausam.imd.gov.in/goa/mcdata/rainfall.pdf",
+    "coordinateSource": "https://prod-qt-images.s3.amazonaws.com/indiawaterportal/import/sites/default/files/iwp2/Watch_Keeping_Mechanism_NIO_2010.pdf#page=22",
+    "note": "Rounded coordinates from a historical NIO inventory. The current instrument location remains to be confirmed.",
+    "seasonal": 139.4,
+    "daily": 0,
+    "id": "RG-10"
+  },
+  {
+    "name": "Margao",
+    "network": "IMD Goa",
+    "district": "South Goa",
+    "taluka": "Salcete",
+    "coords": [
+      15.2833,
+      73.9667
+    ],
+    "status": "Historical approximate",
+    "kind": "Daily bulletin",
+    "source": "https://mausam.imd.gov.in/goa/mcdata/rainfall.pdf",
+    "coordinateSource": "https://prod-qt-images.s3.amazonaws.com/indiawaterportal/import/sites/default/files/iwp2/Watch_Keeping_Mechanism_NIO_2010.pdf#page=22",
+    "note": "Rounded coordinates from a historical NIO inventory. The current instrument location remains to be confirmed.",
+    "seasonal": 75.2,
+    "daily": 0,
+    "id": "RG-11"
+  },
+  {
+    "name": "Mormugao",
+    "network": "IMD Goa",
+    "district": "South Goa",
+    "taluka": "Mormugao",
+    "coords": [
+      15.3833,
+      73.8167
+    ],
+    "status": "Historical approximate",
+    "kind": "Daily bulletin",
+    "source": "https://mausam.imd.gov.in/goa/mcdata/rainfall.pdf",
+    "coordinateSource": "https://prod-qt-images.s3.amazonaws.com/indiawaterportal/import/sites/default/files/iwp2/Watch_Keeping_Mechanism_NIO_2010.pdf#page=22",
+    "note": "Rounded coordinates from a historical NIO inventory. The current instrument location remains to be confirmed.",
+    "seasonal": 33.3,
+    "daily": 0,
+    "id": "RG-12"
+  },
+  {
+    "name": "Quepem",
+    "network": "IMD Goa",
+    "district": "South Goa",
+    "taluka": "Quepem",
+    "coords": [
+      15.2167,
+      74.0667
+    ],
+    "status": "Historical approximate",
+    "kind": "Daily bulletin",
+    "source": "https://mausam.imd.gov.in/goa/mcdata/rainfall.pdf",
+    "coordinateSource": "https://prod-qt-images.s3.amazonaws.com/indiawaterportal/import/sites/default/files/iwp2/Watch_Keeping_Mechanism_NIO_2010.pdf#page=22",
+    "note": "Rounded coordinates from a historical NIO inventory. The current instrument location remains to be confirmed.",
+    "seasonal": 40.2,
+    "daily": 0,
+    "id": "RG-13"
+  },
+  {
+    "name": "Sanguem",
+    "network": "IMD Goa",
+    "district": "South Goa",
+    "taluka": "Sanguem",
+    "coords": [
+      15.2333,
+      74.15
+    ],
+    "status": "Historical approximate",
+    "kind": "Daily bulletin",
+    "source": "https://mausam.imd.gov.in/goa/mcdata/rainfall.pdf",
+    "coordinateSource": "https://prod-qt-images.s3.amazonaws.com/indiawaterportal/import/sites/default/files/iwp2/Watch_Keeping_Mechanism_NIO_2010.pdf#page=22",
+    "note": "Rounded coordinates from a historical NIO inventory. The current instrument location remains to be confirmed.",
+    "seasonal": 65.2,
+    "daily": 0,
+    "id": "RG-14"
+  },
+  {
+    "name": "Colvale",
+    "network": "Goa WRD",
+    "district": "North Goa",
+    "taluka": "Bardez",
+    "coords": null,
+    "reportedCoords": [
+      15.03166667,
+      74.04333333
+    ],
+    "status": "Coordinate conflict",
+    "kind": "Manual daily archive",
+    "source": "https://nwdp.nwic.gov.in/en/dataset/rainfall-telemetry-hourly-goa-water-department/resource/6a654944-5169-4c5f-81f4-763453b1bbc9",
+    "note": "The portal gives Colvale the same coordinates as Chapoli. The reported coordinates are well south of Colvale.",
+    "start": "2009-06-01",
+    "end": "2017-12-06",
+    "id": "RG-15"
+  },
+  {
+    "name": "Dhargal",
+    "network": "Goa WRD",
+    "district": "North Goa",
+    "taluka": "Bardez",
+    "coords": [
+      15.66888889,
+      73.83805556
+    ],
+    "reportedCoords": null,
+    "status": "Archive coordinates",
+    "kind": "Manual daily archive",
+    "source": "https://nwdp.nwic.gov.in/en/dataset/rainfall-telemetry-hourly-goa-water-department/resource/6a654944-5169-4c5f-81f4-763453b1bbc9",
+    "note": "Coordinates and administrative labels are as listed in the archive. Current operation is unconfirmed.",
+    "start": "2009-06-04",
+    "end": "2017-12-06",
+    "id": "RG-16"
+  },
+  {
+    "name": "Opa",
+    "network": "Goa WRD",
+    "district": "North Goa",
+    "taluka": "Ponda",
+    "coords": [
+      15.41138889,
+      74.05472222
+    ],
+    "reportedCoords": null,
+    "status": "Archive coordinates",
+    "kind": "Manual daily archive",
+    "source": "https://nwdp.nwic.gov.in/en/dataset/rainfall-telemetry-hourly-goa-water-department/resource/6a654944-5169-4c5f-81f4-763453b1bbc9",
+    "note": "Coordinates and administrative labels are as listed in the archive. Current operation is unconfirmed.",
+    "start": "2010-04-17",
+    "end": "2016-11-16",
+    "id": "RG-17"
+  },
+  {
+    "name": "Valpoi",
+    "network": "Goa WRD",
+    "district": "North Goa",
+    "taluka": "Satari",
+    "coords": null,
+    "reportedCoords": [
+      15.03027778,
+      74.13888889
+    ],
+    "status": "Coordinate conflict",
+    "kind": "Manual daily archive",
+    "source": "https://nwdp.nwic.gov.in/en/dataset/rainfall-telemetry-hourly-goa-water-department/resource/6a654944-5169-4c5f-81f4-763453b1bbc9",
+    "note": "The portal coordinates fall in southern Goa, far from Valpoi. This archive entry is kept separate from the IMD listing.",
+    "start": "2009-06-01",
+    "end": "2017-12-06",
+    "id": "RG-18"
+  },
+  {
+    "name": "Chapoli",
+    "network": "Goa WRD",
+    "district": "South Goa",
+    "taluka": "Canacona",
+    "coords": null,
+    "reportedCoords": [
+      15.03166667,
+      74.04333333
+    ],
+    "status": "Coordinate conflict",
+    "kind": "Manual daily archive",
+    "source": "https://nwdp.nwic.gov.in/en/dataset/rainfall-telemetry-hourly-goa-water-department/resource/6a654944-5169-4c5f-81f4-763453b1bbc9",
+    "note": "The portal gives Chapoli the same coordinates as Colvale. Confirm the Chapoli instrument position before plotting.",
+    "start": "2009-07-09",
+    "end": "2015-10-30",
+    "id": "RG-19"
+  },
+  {
+    "name": "Cuncolim",
+    "network": "Goa WRD",
+    "district": "South Goa",
+    "taluka": "Salcete",
+    "coords": [
+      15.17111111,
+      74.00611111
+    ],
+    "reportedCoords": null,
+    "status": "Archive coordinates",
+    "kind": "Manual daily archive",
+    "source": "https://nwdp.nwic.gov.in/en/dataset/rainfall-telemetry-hourly-goa-water-department/resource/6a654944-5169-4c5f-81f4-763453b1bbc9",
+    "note": "Coordinates and administrative labels are as listed in the archive. Current operation is unconfirmed.",
+    "start": "2009-07-08",
+    "end": "2015-10-12",
+    "id": "RG-20"
+  },
+  {
+    "name": "Ganjem",
+    "network": "Goa WRD",
+    "district": "North Goa",
+    "taluka": "Satari",
+    "coords": [
+      15.46888889,
+      74.09305556
+    ],
+    "reportedCoords": null,
+    "status": "Archive coordinates",
+    "kind": "Hourly telemetry archive",
+    "source": "https://nwdp.nwic.gov.in/en/dataset/rainfall-telemetry-hourly-goa-water-department/resource/948c097c-b990-4df6-89a0-60a4d2a0bd0f",
+    "note": "The two Ganjem records have different agency coordinates and are retained separately.",
+    "start": "2021-01-10",
+    "end": "2025-08-02",
+    "id": "RG-21"
+  },
+  {
+    "name": "Gogol",
+    "network": "Goa WRD",
+    "district": "South Goa",
+    "taluka": "Salcete",
+    "coords": [
+      15.28527778,
+      73.98027778
+    ],
+    "reportedCoords": null,
+    "status": "Archive coordinates",
+    "kind": "Hourly telemetry archive",
+    "source": "https://nwdp.nwic.gov.in/en/dataset/rainfall-telemetry-hourly-goa-water-department/resource/948c097c-b990-4df6-89a0-60a4d2a0bd0f",
+    "note": "Coordinates and administrative labels are as listed in the archive. Current operation is unconfirmed.",
+    "start": "2021-01-10",
+    "end": "2025-11-19",
+    "id": "RG-22"
+  },
+  {
+    "name": "Karapur",
+    "network": "Goa WRD",
+    "district": "North Goa",
+    "taluka": "Bicholim",
+    "coords": [
+      15.56694444,
+      74.00472222
+    ],
+    "reportedCoords": null,
+    "status": "Archive coordinates",
+    "kind": "Hourly telemetry archive",
+    "source": "https://nwdp.nwic.gov.in/en/dataset/rainfall-telemetry-hourly-goa-water-department/resource/948c097c-b990-4df6-89a0-60a4d2a0bd0f",
+    "note": "Coordinates and administrative labels are as listed in the archive. Current operation is unconfirmed.",
+    "start": "2021-01-02",
+    "end": "2025-11-04",
+    "id": "RG-23"
+  },
+  {
+    "name": "Porvorim",
+    "network": "Goa WRD",
+    "district": "North Goa",
+    "taluka": "Bardez",
+    "coords": [
+      15.51694444,
+      73.835
+    ],
+    "reportedCoords": null,
+    "status": "Archive coordinates",
+    "kind": "Hourly telemetry archive",
+    "source": "https://nwdp.nwic.gov.in/en/dataset/rainfall-telemetry-hourly-goa-water-department/resource/948c097c-b990-4df6-89a0-60a4d2a0bd0f",
+    "note": "Coordinates and administrative labels are as listed in the archive. Current operation is unconfirmed.",
+    "start": "2021-03-06",
+    "end": "2025-09-09",
+    "id": "RG-24"
+  },
+  {
+    "name": "Ganjem",
+    "network": "CWC",
+    "district": "North Goa",
+    "taluka": "Ponda",
+    "coords": [
+      15.47083333,
+      74.09916667
+    ],
+    "reportedCoords": null,
+    "status": "Archive coordinates",
+    "kind": "Manual daily archive",
+    "source": "https://nwdp.nwic.gov.in/en/dataset/rainfall-manual-daily-central-water-commission-cwc-goa/resource/18035f97-8c17-476e-a175-492898e94ae8",
+    "note": "The two Ganjem records have different agency coordinates and are retained separately.",
+    "start": "2016-06-03",
+    "end": "2020-10-27",
+    "id": "RG-25"
+  }
+]
