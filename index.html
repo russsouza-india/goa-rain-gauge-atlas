@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Explore Goa's rain gauge reporting locations and rainfall archives.">
+<title>Goa Rain Gauge Atlas</title>
+<link rel="stylesheet" href="leaflet.css">
+<link rel="stylesheet" href="atlas.css">
+<script defer src="leaflet.js"></script>
+<script defer src="atlas.js"></script>
+</head>
+<body>
+<header><div class="wrap brand"><span class="drop" aria-hidden="true">◒</span> Gyaan Map Goa <a href="#sources">Data sources</a></div></header>
+<main class="wrap">
+<section class="intro">
+<div><h1>Goa Rain Gauge Atlas</h1><p>Explore where rainfall is measured across Goa and find the records behind each station.</p></div>
+<div class="counts" id="counts"></div>
+</section>
+<section class="explorer" aria-label="Station explorer">
+<div class="controls">
+<label>Find a station <input id="query" type="search" placeholder="Name or taluka"></label>
+<label>Reporting network <select id="network"><option value="">All networks</option><option>IMD Goa</option><option>Goa WRD</option><option>CWC</option></select></label>
+<label>District in register <select id="district"><option value="">All districts</option><option>North Goa</option><option>South Goa</option></select></label>
+<button id="download" type="button">Download filtered CSV</button>
+</div>
+<div class="panes">
+<section class="map-pane" aria-labelledby="map-title"><div class="bar"><h2 id="map-title">Station map</h2><button id="fit" type="button">Fit stations</button></div>
+<div id="map" aria-label="Map of rain gauge locations"></div>
+<div class="legend"><span><i class="imd"></i> IMD Goa</span><span><i class="wrd"></i> Goa WRD</span><span><i class="cwc"></i> CWC</span><span>Hollow markers show historical approximate coordinates.</span></div>
+</section>
+<aside class="detail" id="details" aria-live="polite"></aside>
+</div>
+</section>
+<section class="registry" aria-labelledby="reg-title">
+<div class="bar"><h2 id="reg-title">Station register</h2><label>Sort <select id="sort"><option value="north">North to south</option><option value="name">Station name</option><option value="network">Network</option></select></label></div>
+<p id="result" role="status"></p>
+<div class="table-scroll"><table><thead><tr><th>Atlas ID</th><th>Station</th><th>Network</th><th>District</th><th>Location status</th></tr></thead><tbody id="rows"></tbody></table></div>
+</section>
+<section class="sources" id="sources">
+<h2>Data sources and coverage</h2>
+<p>The register covers the IMD Goa bulletin of 1 November 2026 and the Goa WRD and CWC rainfall archives linked below. Further agency inventories and field verification are needed for a complete cross-agency census. Atlas IDs identify source records. Separate records can refer to the same locality.</p>
+<ul><li><a href="https://mausam.imd.gov.in/goa/mcdata/rainfall.pdf">IMD Goa daily rainfall bulletin</a> · the source PDF is replaced as new bulletins are issued.</li>
+<li><a href="https://nwdp.nwic.gov.in/en/dataset/rainfall-telemetry-hourly-goa-water-department">Goa WRD rainfall archives</a> · manual daily and hourly telemetry datasets.</li>
+<li><a href="https://nwdp.nwic.gov.in/en/dataset/rainfall-manual-daily-central-water-commission-cwc-goa">CWC Goa rainfall archive</a> · manual daily records.</li>
+<li><a href="https://prod-qt-images.s3.amazonaws.com/indiawaterportal/import/sites/default/files/iwp2/Watch_Keeping_Mechanism_NIO_2010.pdf#page=22">NIO historical observatory inventory</a> · rounded coordinates for selected IMD locations.</li></ul>
+<p>District and taluka labels can reflect the source’s administrative geography. Five records with missing or conflicting coordinates remain available through the register.</p>
+</section>
+</main>
+<footer><div class="wrap">Gyaan Map Goa · Rain Gauge Atlas</div></footer>
+</body></html>
