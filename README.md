@@ -1,6 +1,6 @@
 # Goa Rain Gauge Atlas
 
-Part of Gyaan Map Goa. The atlas includes an interactive station map, a searchable station register, source links, and a filtered CSV download.
+Part of GyaanMap Goa. The atlas includes an interactive station map, a searchable station register, source links, and a filtered CSV download.
 
 ## Copyright and licence
 
